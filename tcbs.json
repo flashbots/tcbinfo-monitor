@@ -3,8 +3,8 @@
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:00Z",
-      "nextUpdate": "2027-01-05T23:45:00Z",
+      "issueDate": "2026-12-07T23:45:00Z",
+      "nextUpdate": "2027-01-06T23:45:00Z",
       "fmspc": "00A06D080000",
       "pceId": "0000",
       "tcbType": 0,
@@ -303,14 +303,14 @@
         }
       ]
     },
-    "signature": "7bd2bb9366a5a714a13dd9f6f782c5f65e6b749cca3ec74963c0c3b989a72990adf68316c2a4b144bfca8cd39d6528bb6bfbb5120a6e79d42713b597a381bd94"
+    "signature": "55cc4a57181bf5ad78b92cd3cbb3fb84ee529becc8a964c5294456eeeab29347f81397a72cdc52c959004fc9b354de3e47331ae44e5b13b4a173c8454c493c8c"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-07T23:45:01Z",
+      "nextUpdate": "2027-01-06T23:45:01Z",
       "fmspc": "00A06D080000",
       "pceId": "0000",
       "tcbType": 0,
@@ -997,14 +997,14 @@
         }
       ]
     },
-    "signature": "2e0e3eba555dfff5901086059226d62210582fed9de20d52cf659458c68a20508adb35257ef8711fd6d625b67f8e91ff21bd7aa4f5a6d88fcb1506b37af6b6ec"
+    "signature": "607c534ce5663bd72335419b64adf7c363aaa303351025e44e88f13edb3535eeac367097d72894757b15b1c8563557c5f8155aa26d27b4864a73972268219f77"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-07T23:45:01Z",
+      "nextUpdate": "2027-01-06T23:45:01Z",
       "fmspc": "70A06D070000",
       "pceId": "0000",
       "tcbType": 0,
@@ -1303,14 +1303,14 @@
         }
       ]
     },
-    "signature": "6c3826516b6eece9be7b1cb5ae5bf6f81cd933efca36684349af3772e1b9bbf06ba634628a176cb033ef15928e8abc3885b2d7df225752f2f881d941ff1a3eb8"
+    "signature": "e2c2a1805cec421ac96671a590810a9656043a6d46449768d0cc998c5d43005318929c5dcbdfc5f83f30885cf8d8f1134bf0fd099579ca95adde640663cd2734"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-07T23:45:01Z",
+      "nextUpdate": "2027-01-06T23:45:01Z",
       "fmspc": "70A06D070000",
       "pceId": "0000",
       "tcbType": 0,
@@ -1997,14 +1997,14 @@
         }
       ]
     },
-    "signature": "33d4200c0bd10eee1f5ead683a3dbdaea674a45ae68f4240ab71317c0b7b1a317034350d25b80d87a233fb91a5e4e421b0b4a28a9a2c1df7dac585589406143d"
+    "signature": "da9d7a5639f8614e0b31f9719c703173964d2b81c2f5018780b97128cfb07b5584788a1569ebac02b6196945b737c848e6d88284ee2b383043e2ae715132499d"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:13Z",
+      "nextUpdate": "2027-01-07T00:07:13Z",
       "fmspc": "00A06E050000",
       "pceId": "0000",
       "tcbType": 0,
@@ -2226,14 +2226,14 @@
         }
       ]
     },
-    "signature": "cf75fe545eeece2dee69d9beac47a798c423984ab85b3ce023f628429cdd30d2be8dd08750f51c7bb155c0acb222e35e66559be086dc5d2471f809d2513ebd77"
+    "signature": "24255ed1c0a1777fad32d30372d8a88d721e19899d5fcb19e3be1ec8c7f22cfcf5e9d18f9fa65e3806562bb465a8784bbc3a8df0eceb72c0c5c909726c6416c3"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:13Z",
+      "nextUpdate": "2027-01-07T00:07:13Z",
       "fmspc": "00A06E050000",
       "pceId": "0000",
       "tcbType": 0,
@@ -2779,14 +2779,14 @@
         }
       ]
     },
-    "signature": "872a5f587173a209a444e8fab5bdf70b8b8fa9b95cf73b5cfd591ffcd1194b7753ce45817f991d1a498aa7fdac2741b01c2f83a9674dc400bcef976d73620548"
+    "signature": "472dba007fc2b4743711f31c4209587ab87e9ba129688609ccdd57518a55b0d2122554a28c49aec0ab9cdc18dfb521583cfad5471452d22b4b3cd065708106fd"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:13Z",
+      "nextUpdate": "2027-01-07T00:07:13Z",
       "fmspc": "00906EA50000",
       "pceId": "0000",
       "tcbType": 0,
@@ -4362,14 +4362,14 @@
         }
       ]
     },
-    "signature": "e4d95cf74fb502b0bd38bb56b4b058665b348467ac3ff488ee4f33f7dda21bad8e9f6e6c15c240061b9728a9dbc8dc97300c680cd04d74a760fe736f25295e44"
+    "signature": "21f26fb808f26d73d5fd481ea23629f9ec9353b9eb10fe13b0bf5ef25390710f00cacca0c004ca0658a2c1f91ea2cbe9fa0bebb42b518e97ffb217129644b335"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:13Z",
+      "nextUpdate": "2027-01-07T00:07:13Z",
       "fmspc": "20606C040000",
       "pceId": "0000",
       "tcbType": 0,
@@ -5574,14 +5574,14 @@
         }
       ]
     },
-    "signature": "ec23cdbe8f95d52574061a68f5f9003d29fe76e225f0f96a0972e3a1dd22414c6d0718ba21d2f702b1d000ca7ef8eede4f4386ed3951b9b05a9516425a707a1c"
+    "signature": "5a93c4eebe31ce40b34517ec7a211eb0efa594ece9f48c9c00b0b2a27f765240ddc3fd86c57f12640311cb5bef7f2295a5fc557525eb725343f9ee287f82d259"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-07T00:00:58Z",
-      "nextUpdate": "2027-01-06T00:00:58Z",
+      "issueDate": "2026-12-08T00:07:14Z",
+      "nextUpdate": "2027-01-07T00:07:14Z",
       "fmspc": "50806F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -6136,14 +6136,14 @@
         }
       ]
     },
-    "signature": "d8d42efbf4c39726feea3cbb71e58e96d28c5e0b68a1c21425534ffb1c328b73ae2fcefd2665ea02a6269015f0131a84b409f957e84e67438a04db8c83f4e04f"
+    "signature": "bfdc90f6564003e7c3862ad1a1d469b617cee942ce4d59cf62e2c0435268ddf9e944d54013f602fa2ec5d3ccac8369fb65bad2e3d42ec346b84d6dca2e51e63b"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:16:35Z",
-      "nextUpdate": "2027-01-05T23:16:35Z",
+      "issueDate": "2026-12-08T00:07:14Z",
+      "nextUpdate": "2027-01-07T00:07:14Z",
       "fmspc": "50806F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -7273,14 +7273,14 @@
         }
       ]
     },
-    "signature": "ce2d7ac21df7e7f1b5980d9af977f0d504837975acba6438e2dbc360df605e61389703d484749a4572a013d5ca49f0fa368d88ee7832f1f60997281da43a8b5f"
+    "signature": "647491bdefdbe2b851fe01df8924549f2560e8dea2f8268272a6c756e72ac4c414182e0d99a6358d7422540e8842f5a19fb7adc35b43085944f0a68ee8ecc872"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:30:40Z",
-      "nextUpdate": "2027-01-05T23:30:40Z",
+      "issueDate": "2026-12-08T00:02:03Z",
+      "nextUpdate": "2027-01-07T00:02:03Z",
       "fmspc": "00A067110000",
       "pceId": "0000",
       "tcbType": 0,
@@ -8273,14 +8273,14 @@
         }
       ]
     },
-    "signature": "599206f9b8f58a30a31b9d1e1c3d3870b9c413deac319902d22f23965b0d4d87d12d8261deb4e87e04ffceb6c22a80f647e038d229d10cd4ed7e6048323fb985"
+    "signature": "ee4bf86ae425c499a46c43fa09151fdac37c0cdc4880624b3ff38e5b326e144e7b18294d7a49ab10c309c6f18c53d50d3ba87b949e056bc54bb4cfe010aad027"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-07T00:00:59Z",
-      "nextUpdate": "2027-01-06T00:00:59Z",
+      "issueDate": "2026-12-08T00:07:14Z",
+      "nextUpdate": "2027-01-07T00:07:14Z",
       "fmspc": "00606C040000",
       "pceId": "0000",
       "tcbType": 0,
@@ -9566,14 +9566,14 @@
         }
       ]
     },
-    "signature": "860535eb2ec74c3d2987b7f3f7fcb875d9be2de465a032f7278e1fb4067f1f31628c0c57babc1f1df8897d479773aa2eed21ae566dba6b9f1eb0ba4d2872054a"
+    "signature": "a1cac824f017e1f8ba7f6dcd6d923c55b279aa87ea68a647a0438cf581a49e02468d47fa66845c00db1371cc1f48b928b78c47753a2eee2d224e286ca851306b"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:14Z",
+      "nextUpdate": "2027-01-07T00:07:14Z",
       "fmspc": "00706E470000",
       "pceId": "0000",
       "tcbType": 0,
@@ -10708,14 +10708,14 @@
         }
       ]
     },
-    "signature": "84ad7b9b1e7543818ed0948022e3f175e7b5718dac28b38d6ab94ec87379c4f55da4e703897b383e7d9342a63d7fbc1267c7bc20c18af21822d96ae4e97fee90"
+    "signature": "613c43b25412a3412bd43e9e05c8b503c08ff3eb3d3e35de6bd033bfd10defd107b75d40aa3802ab2b4e55ee09acf008b0b4661643b37957896ec347436bc436"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:14Z",
+      "nextUpdate": "2027-01-07T00:07:14Z",
       "fmspc": "00806EA60000",
       "pceId": "0000",
       "tcbType": 0,
@@ -12291,14 +12291,14 @@
         }
       ]
     },
-    "signature": "2fe4da6fe610748e500fd20b717e9540bda715a1ada91b00ddff734719631b58d85b1865f449f70dd377b0ed1c9158aef1593131b55ef8a2b73ca49c93b8017b"
+    "signature": "7be76cf83ec42aef465db8092403a0743cd60836f0bf223c29fc090c00261b7fcfd607e6e6a97343b2bed1062a54f6eec4e746caaa1a9ec6868ffdca4afb892e"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-07T00:00:50Z",
-      "nextUpdate": "2027-01-06T00:00:50Z",
+      "issueDate": "2026-12-08T00:07:14Z",
+      "nextUpdate": "2027-01-07T00:07:14Z",
       "fmspc": "00706A800000",
       "pceId": "0000",
       "tcbType": 0,
@@ -12900,14 +12900,14 @@
         }
       ]
     },
-    "signature": "38b8efd0fb7221ae9bac36048f9d3d67383e3ce7bb643de33129b4088b7378cb6be6f407cfcfc893328afbf24972dcd66b21f2cac312d9e497ba8b65b8c81c3b"
+    "signature": "dab19aaabad1bf3a8b5e1e19c44a3c17d1cfc6fc87d4d44daafc725be7d71f47bd4bc91a408b6334df44fae522989d3e9f58b033a4795e85c8b1a6dbc2df0cb1"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-07T23:45:00Z",
+      "nextUpdate": "2027-01-06T23:45:00Z",
       "fmspc": "00706A100000",
       "pceId": "0000",
       "tcbType": 0,
@@ -13741,14 +13741,14 @@
         }
       ]
     },
-    "signature": "7c9dc156d141c82256a42f6e27f55eafec125393f48f23ccb070ae4ef66ebb29cd777f075287e3b0eb28a5ecfdf22ec53bb58363bc44d69f4df881d6fd30e8e7"
+    "signature": "4c18a9133575b5c07b6a0ce4a9a76b7422b4f924f16fed07915ffbaa33a77cb42e157aa91d09d51958458adabbdaaecea6b36c78b5109e3b9ccb38d89eb112cc"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:15Z",
+      "nextUpdate": "2027-01-07T00:07:15Z",
       "fmspc": "20A06E050000",
       "pceId": "0000",
       "tcbType": 0,
@@ -13970,14 +13970,14 @@
         }
       ]
     },
-    "signature": "3b271e31e1aa918b71b0b94e00bd493c126f1d0fb2ed1efd46e4cc9e82f30b513e5dcdb40f6177516c0285787fd83e97d9c757a3c97cfc1b68249bd41282f976"
+    "signature": "1b3b1b5879e5ef6be58a5a7cf60b04fb9830fb913c096471091e34da5d6b431679de7a650067d3b000b7087bd27f5cfa9831e8c8065cbd380733f4e3a5b40921"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:15Z",
+      "nextUpdate": "2027-01-07T00:07:15Z",
       "fmspc": "20A06E050000",
       "pceId": "0000",
       "tcbType": 0,
@@ -14523,14 +14523,14 @@
         }
       ]
     },
-    "signature": "c339628200f493551da34d59c0542acc36d5391712797a0ccf63830dc9bd5bfd0d005d74cf5974049ad1910fb548552062c64b8d4b15490df53f5f16e732da5d"
+    "signature": "49daa2d271e4da80c8e95488dd8f0de95bdcbcb32a5dd4b6364fa15ec75992bf8af0fe346887a070eb114355f0b9cf2a934a82244e67706ccf6a82999e0752c5"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:00Z",
-      "nextUpdate": "2027-01-05T23:45:00Z",
+      "issueDate": "2026-12-08T00:07:15Z",
+      "nextUpdate": "2027-01-07T00:07:15Z",
       "fmspc": "F0806F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -15066,14 +15066,14 @@
         }
       ]
     },
-    "signature": "1ed7ad8d8325089c4045c79de50bdc00a74e1b3710757d8cb1b1096efb487bcd23668bcde3c7ad77ca3b1f190890aafa68706009f8ec1b1249104617787d8b39"
+    "signature": "6d199412f809bbb437ded8a67d439f3b4a9124acfe194ee35057dc7c885295b416cb38a1f9b005f1f489ba65f3ad77bb24319d2a7e5916718a5be61ff358118e"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:15Z",
+      "nextUpdate": "2027-01-07T00:07:15Z",
       "fmspc": "00806EB70000",
       "pceId": "0000",
       "tcbType": 0,
@@ -15202,14 +15202,14 @@
         }
       ]
     },
-    "signature": "7a670fe1ae34c114f9cc008fe2c751b6f1f2b0188e9875d4dedd91e6f4bb783a21efd2272431d9a06936e53970fe6e6c18fc1a2fb1bf202e40c44ef8b42764a5"
+    "signature": "95c68b61347af921f9dfa935447559cd7886be7dffb7615925fe6f6e001ca63413c26eaba9e03ae7f85110c73c68dd8c2e28b105ead88308c8f88adde0f43234"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:15Z",
+      "nextUpdate": "2027-01-07T00:07:15Z",
       "fmspc": "00906EC50000",
       "pceId": "0000",
       "tcbType": 0,
@@ -16704,14 +16704,14 @@
         }
       ]
     },
-    "signature": "4793721d4728892f5f5549d2c7345b7431a3cd63376cd6195f1916bfb183e9cb0667ce7a263037ae25f5cc6f43770a94ceb194c5f4474efd5ab773b82781abd8"
+    "signature": "76a5c6ae64ff1ec6e48b7bd14b9f4ca4a1cd019116b8d545c9387c1bb7e4658564f2f62e0a775286881e4c1313b9454a3488c9163f2b95ef30c74107e9516c63"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-07T00:01:00Z",
-      "nextUpdate": "2027-01-06T00:01:00Z",
+      "issueDate": "2026-12-08T00:07:15Z",
+      "nextUpdate": "2027-01-07T00:07:15Z",
       "fmspc": "90806F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -17266,14 +17266,14 @@
         }
       ]
     },
-    "signature": "7e30a514f882cae9ecd6da2b8a8fc2d8ed57b1206e7ded9a4a5c60b9cefb90cc5c3110f592cf07190802c79dad97d38b360037cd7f2efe6391fc752e66bfd3f3"
+    "signature": "67e76f3d4ee30184c2e6cfd4633560d5cdcefbfe0b79821b92213692ee458bd85c36fa7f0642ba14f1d5d3b2d077607346ff6c5535f0e9eb8374b386eaa2f78f"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:15Z",
+      "nextUpdate": "2027-01-07T00:07:15Z",
       "fmspc": "10A06F010000",
       "pceId": "0000",
       "tcbType": 0,
@@ -17349,14 +17349,14 @@
         }
       ]
     },
-    "signature": "5784f6536397e5cc1a29e94b4be0f7d8cdbb75c0cbccbcb0e5cbcb4ebe6fc87201668dacf000ac587cc3e115232d27fd9d5ba304185c7734d254a7503831620d"
+    "signature": "17bdcaca0a80b9a467e0b1f4310a2f0dc6fb12130abe76d48ba36e0f9abdaebf144a95bdd7413636a63466884d9045ee745bf13a1350163548f68ea5f07e42a9"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:16Z",
+      "nextUpdate": "2027-01-07T00:07:16Z",
       "fmspc": "10A06F010000",
       "pceId": "0000",
       "tcbType": 0,
@@ -17640,14 +17640,14 @@
         }
       ]
     },
-    "signature": "96fe0cbdd1d41d35f3fc15399fc3626f3878e6cc7140c792ef19efeb5562d01c7a541d04bbee07593693d5fd9529683f01621783d3fe7ee1c8b54c721ffaac00"
+    "signature": "81568b0caf4bc2fe12d4f757547307752fff4e6cfc5fd9400cd6b940473f4f9b6fe4fe1c441b1b9f0b8ee75d03771be54326934498798cad0422dd498b80cd0f"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:16Z",
+      "nextUpdate": "2027-01-07T00:07:16Z",
       "fmspc": "00906EC10000",
       "pceId": "0000",
       "tcbType": 0,
@@ -17776,14 +17776,14 @@
         }
       ]
     },
-    "signature": "2aa0d7925b3918216b4a2f1eabb5dc662a502ffe7a480a5314db06642e099765dc34ef60529b33cb4d103e7219a834283bdbaf206078bd8d88e6b4318f35dfd4"
+    "signature": "451e6aa7e6ceb10fa3100a499b9defcdec6192fa5df5a428d8623785a570a98973e96a976fa200b62901332cb22d64d0e9cc9efc24eb5aa2eef4433b540b0374"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:37:38Z",
-      "nextUpdate": "2027-01-05T23:37:38Z",
+      "issueDate": "2026-12-07T23:56:31Z",
+      "nextUpdate": "2027-01-06T23:56:31Z",
       "fmspc": "B0C06F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -18170,14 +18170,14 @@
         }
       ]
     },
-    "signature": "10578e94fca30544effeb8753d8cf98b74b637123071c7570772abf7a6322e16dedf30f6bc31f5ca854178323d4f72af860f618462c9a01aca5f8c804b79175d"
+    "signature": "f35d406b580b23c152200fa1736327115dc95981db6eaff4c017f0506dd6820918bec8495760779ef08750c9205691748f4c015fd226ddc4f615f408af983945"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:35:40Z",
-      "nextUpdate": "2027-01-05T23:35:40Z",
+      "issueDate": "2026-12-07T23:56:34Z",
+      "nextUpdate": "2027-01-06T23:56:34Z",
       "fmspc": "B0C06F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -19009,14 +19009,14 @@
         }
       ]
     },
-    "signature": "b39493886f958014bb6c611b510fa80d321baf2e2c1e24512e63a6008cd0df06446aeb2c76e7d16896e2103667137a83994bd8187d23283c4375f4c7436f10de"
+    "signature": "c7e0c15e1a337d4be7b5d1036186e5019d105cbdd37e12bb392a4c6852aaab26cd1ffd4c4ba0cc05edcb540d77f58ab3526dafc32993181955202ef49146fcf3"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:16Z",
+      "nextUpdate": "2027-01-07T00:07:16Z",
       "fmspc": "20A06F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -19392,14 +19392,14 @@
         }
       ]
     },
-    "signature": "a54d48bd4a1df13b665e030ea10cf9b7d6cffb9b63d3b3529cd0782d1d8ef0108945cc5519a8d7993ab81fb5f5a3befb0cc02bfca7445211aa71de96b5db019f"
+    "signature": "bab3efb062fe3b22c360c83ae7276bb55cd26cff308a003e7481b3c27a1b7b60b9b11f3a98e19acee2b4280a91d33298817ac330f1488265502c34bdd8743700"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:43:07Z",
-      "nextUpdate": "2027-01-05T23:43:07Z",
+      "issueDate": "2026-12-07T23:58:19Z",
+      "nextUpdate": "2027-01-06T23:58:19Z",
       "fmspc": "20A06F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -20220,14 +20220,14 @@
         }
       ]
     },
-    "signature": "58318d047b1d02715af1c12b2e54079a289d47d74861d501fd299e0974a930ce4b1c0f4c283d7e204e2d16b413c0df9939534c5f5e017d1395310b588aaa5334"
+    "signature": "b53534544d17bcac13630795878a55d1da377955bd8ea63289ee59a9810e50a9a04653a651ef42a290d54c1cd4bc06e47c8b109c0b53fe257d4afd9edf5b172f"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-07T00:00:56Z",
-      "nextUpdate": "2027-01-06T00:00:56Z",
+      "issueDate": "2026-12-08T00:07:16Z",
+      "nextUpdate": "2027-01-07T00:07:16Z",
       "fmspc": "00906ED50000",
       "pceId": "0000",
       "tcbType": 0,
@@ -21690,14 +21690,14 @@
         }
       ]
     },
-    "signature": "b97e0450b8c9c9de52227f66cce5879911a6b2f22d75560787e1f08d128aa30e64246c4282e45ed38a828fae3884586d5f48f06761f909f940bb32cc18d9f4f8"
+    "signature": "cde1535bb83ae838ff57b5bca915354a3c1c38afe5ee6bfd38f6f426239e26e45bf2e53cdd6b20153e2e9985566f80b8521390b59127d33e1f71beb19d60a17e"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:16Z",
+      "nextUpdate": "2027-01-07T00:07:16Z",
       "fmspc": "60A06F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -21995,14 +21995,14 @@
         }
       ]
     },
-    "signature": "7389a3c5b1e100b1fda7f886fa48f9a62716cfa647e828f14099c619a0e95870847d3997d70cd452d076637b38e52c3fdbc3376b62620f973c2a29f665820014"
+    "signature": "0c1c9ca19cd820267e6e55bba904dd34f5fac6ddb9307a5334536967162b826a1c782ca2a4f9146f8f5c0d19ec3865f40d6ee3f3a13bb00fda914aa072514e22"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:16Z",
+      "nextUpdate": "2027-01-07T00:07:16Z",
       "fmspc": "60A06F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -22685,14 +22685,14 @@
         }
       ]
     },
-    "signature": "e0f3245f301fb13854fcd127fc177137a5a3d15963a526708c128ab2ee074d94551a2b7a866f415e9938be46c5b1957ee9df8c46c2090d673b81da64417d6387"
+    "signature": "5407f4b3d49e590e99cf665b31b485a8c937bea1c27af97c90923a05752dfa67112475df979276cf21e5d973190607dc9259296c2f77515f7df24451f5ab9103"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:30:40Z",
-      "nextUpdate": "2027-01-05T23:30:40Z",
+      "issueDate": "2026-12-08T00:07:16Z",
+      "nextUpdate": "2027-01-07T00:07:16Z",
       "fmspc": "00A065510000",
       "pceId": "0000",
       "tcbType": 0,
@@ -23619,14 +23619,14 @@
         }
       ]
     },
-    "signature": "d7cfb3060e5f83c249172ec9ab8d5baec36fa5f7e33025f6d05100e6202f431571797eb3435cbfba868145f2366dd44dcbd30568c7c066bcd19240e859fc9fb9"
+    "signature": "5fe45ce70825404591c0578c535b1f41fecf8b79ff1b877ac0cc65c8c8157a5522df34fe63e94cbe241163611c1ef69365ec5bba1ea835ea1d38dae00abe7153"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-07T00:01:00Z",
-      "nextUpdate": "2027-01-06T00:01:00Z",
+      "issueDate": "2026-12-07T23:43:43Z",
+      "nextUpdate": "2027-01-06T23:43:43Z",
       "fmspc": "30606A000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -24908,14 +24908,14 @@
         }
       ]
     },
-    "signature": "0800ca81b2e88cda89da52c8898cc46a6e983ddadfd4d9fbc0bd427e9a6e55c97340d974af87c123ec7cef89837e55d96cc4335094b517fcd9bce4973f0235b5"
+    "signature": "3d9bd31a5499610b1f07a8492c01053dc235e51595e233e606fbef1850a0820919b1e7356655115e7a41ed3d9099c1d199eb6267591cce1beb765602499b9a1c"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-07T00:00:54Z",
-      "nextUpdate": "2027-01-06T00:00:54Z",
+      "issueDate": "2026-12-08T00:07:17Z",
+      "nextUpdate": "2027-01-07T00:07:17Z",
       "fmspc": "20806EB70000",
       "pceId": "0000",
       "tcbType": 0,
@@ -26410,14 +26410,14 @@
         }
       ]
     },
-    "signature": "4ccccd9e5a0828ba40f526aa4e133c705f191d71a4b848f50f5ab4cb073fec0a05ef4c061b5b720786d2724e97b43992b50b6f0001ae2343edb08dfdbc5f1853"
+    "signature": "bd7e271adf20ae7ca47d22f3c25b04b6d3944951ef2196ecb55e42e86ca446365235fdd6cd7525b4fe20f255affad6f7ea804de293f76c57781744c110d380d6"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:16:38Z",
-      "nextUpdate": "2027-01-05T23:16:38Z",
+      "issueDate": "2026-12-07T23:45:01Z",
+      "nextUpdate": "2027-01-06T23:45:01Z",
       "fmspc": "00906EA10000",
       "pceId": "0000",
       "tcbType": 0,
@@ -27993,14 +27993,14 @@
         }
       ]
     },
-    "signature": "10f1597bb26a36beb67184e1c78f592ff595b534663b3500b7ced367c0ab6bd000917c120b8ffe8d22742c4314b1a55db188ce974a9bc023b45e92a465a46b7d"
+    "signature": "fdb4f41452293c48320c7a328f241732abaed33eaf09982bd1466a418d81a0a244c855a212de18fe947cb037f579cc849cc959d23f0b64d2d025f4b1ae012106"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:17Z",
+      "nextUpdate": "2027-01-07T00:07:17Z",
       "fmspc": "30806F040000",
       "pceId": "0000",
       "tcbType": 0,
@@ -28555,14 +28555,14 @@
         }
       ]
     },
-    "signature": "034aa86f6289c20db40632734cccb146fff298e2793aea23159f622f7d5e4d07824b9f4b8ef11804d3ed43149d0db611d0cfd9e9eb31ba0c53900f650f2a005c"
+    "signature": "a3d74768bf908ac3e3539dd42f88213ea53522c71af2ef3b615d6cff54f7398b6ed72cc6b59b47f5b813fbde4b849672284f39b6fb5587c0d459fcd8d5fded37"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:17Z",
+      "nextUpdate": "2027-01-07T00:07:17Z",
       "fmspc": "C0806F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -29109,14 +29109,14 @@
         }
       ]
     },
-    "signature": "9bdad06b15445a6359fe7bb3f9dac80d43c0cd9b98ba8cc672e743a12d6430337ef1db5cd88bdedb5a02da86731d1daae2a6a21feb828284dace8ad8dce78ac9"
+    "signature": "4f63d6074fe4016c87fd36ddbb85b421c6aefabe84c11fa6949ee114c54cd062d9a4e71f36c581e5fa126e0b60a419a582b1950bfa3870b9deaeea78770010ae"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:17Z",
+      "nextUpdate": "2027-01-07T00:07:17Z",
       "fmspc": "C0806F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -30238,14 +30238,14 @@
         }
       ]
     },
-    "signature": "7dbf00edda09ec69c1c3504ca0c2a74e7e02b85e997ff05d432e9c4f4963cb1e049f68b1eeb16e7961dfd1c70b55205b2febce4286ea00446a1d23a541fd3e5e"
+    "signature": "3ff411c215a3b0a9687a36ace905fd9f35cb83a62ef72b151da9050bad171fde9d1e9040f0fb63cfded7a16cbd0fa6f928b7c926898b186fa56533567c8bfe75"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:47Z",
-      "nextUpdate": "2027-01-05T23:45:47Z",
+      "issueDate": "2026-12-08T00:07:17Z",
+      "nextUpdate": "2027-01-07T00:07:17Z",
       "fmspc": "00D06D010000",
       "pceId": "0000",
       "tcbType": 0,
@@ -30420,14 +30420,14 @@
         }
       ]
     },
-    "signature": "3db0a933ac1da2f489486384bcda978d5004018fcb19f3270dd04a5ac7b32f0902a50f8f85f4203036810804fb1084380b6c03fbacbf945f576cdfa6b74d887e"
+    "signature": "873222f61db2219c0cc50f299a982268dc32386ccc7e6e4883c1f4b0397393ab14ce646376ff7df734c6b6efc7c49654b324b480fcc65e2fa8b9dd4d413e4fdf"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:47Z",
-      "nextUpdate": "2027-01-05T23:45:47Z",
+      "issueDate": "2026-12-08T00:07:17Z",
+      "nextUpdate": "2027-01-07T00:07:17Z",
       "fmspc": "00D06D010000",
       "pceId": "0000",
       "tcbType": 0,
@@ -30879,14 +30879,14 @@
         }
       ]
     },
-    "signature": "1e75616cf5cf0680d2fa47d069a67e4314ceb781543e55b3c9993304aa82023827a7c2f741d72cf6965f93b616481175e818d6657b6e9c82a4f6b469676bcb92"
+    "signature": "8c4ee06e0f80563cccddce1c7c9a166a0949b8eacca2864a0398d1cf5c254df88c87dc77f5f74ed4bbf944e7dc96e89f39b8e2cd59412f356f418848c94ecc45"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:57:04Z",
-      "nextUpdate": "2027-01-05T23:57:04Z",
+      "issueDate": "2026-12-07T23:54:20Z",
+      "nextUpdate": "2027-01-06T23:54:20Z",
       "fmspc": "20A06D080000",
       "pceId": "0000",
       "tcbType": 0,
@@ -31185,14 +31185,14 @@
         }
       ]
     },
-    "signature": "3fcbdb6b49055965dff64e191bed8df75d98b43e5949f200e76e57b09edf4b1fce78699611d523eb1f572a0efefc97dcbd74e5d30f736fcad88674fa04913051"
+    "signature": "c02a54a3f542d4b743f6ada38e98e841cdba74dd4d2912f0d809c8ea57fc7e92292f4434189fd1d1f44be4be883dd3896e8654633718c90db0924191e0c24508"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:57:03Z",
-      "nextUpdate": "2027-01-05T23:57:03Z",
+      "issueDate": "2026-12-07T23:54:17Z",
+      "nextUpdate": "2027-01-06T23:54:17Z",
       "fmspc": "20A06D080000",
       "pceId": "0000",
       "tcbType": 0,
@@ -31879,14 +31879,14 @@
         }
       ]
     },
-    "signature": "e70b618d74e8a47683d8fa8fa9ed1aa87af54574df30951b6deebe2629691638f4cdbb23a97e702d0d5ea58308921c0b623ebba3cac7e47f5282da191fdef405"
+    "signature": "d4d6393171e99f128f59e17d11b178e06f31831454f881231040943da72b9b314b7f20bbfd37d5d0bb1ef5f7c19e3ab934970d2150e653fb838e4e2122897764"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:47Z",
-      "nextUpdate": "2027-01-05T23:45:47Z",
+      "issueDate": "2026-12-08T00:07:18Z",
+      "nextUpdate": "2027-01-07T00:07:18Z",
       "fmspc": "10D06D010000",
       "pceId": "0000",
       "tcbType": 0,
@@ -32061,14 +32061,14 @@
         }
       ]
     },
-    "signature": "1ebaeb1280f06120d9b26257f00ff8abfe9a33f23e2c59d1b5bc44eb51728bd4e57edfd869a2f08d340951a71a66c577fdd291366980e0d1edaa50c660f90f71"
+    "signature": "b78946135a9feedfc3a4fcb8348e860f4a79e8ede99e0daa6c436d1f9a07363709af51f99e1255177e85786b6987658c5de790b8f9fab83cdb6865bdfa7220ca"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:47Z",
-      "nextUpdate": "2027-01-05T23:45:47Z",
+      "issueDate": "2026-12-08T00:07:18Z",
+      "nextUpdate": "2027-01-07T00:07:18Z",
       "fmspc": "10D06D010000",
       "pceId": "0000",
       "tcbType": 0,
@@ -32520,14 +32520,14 @@
         }
       ]
     },
-    "signature": "174721e9bc790daff03c8a9418f291dbdd97fa13e3f86da23539e8ab65365d692b3041e09a3cc2e1a258ddce3c121ce8219cafbe2be0d8f399a759153b19ed8e"
+    "signature": "6104f71b20ddc73ed0ec53fd703c4b8a2f967d6ea7e0a430e9d38752bbadf2efe6da2afa20ec1438b27243d9a807877f031abe3b4c9e4d24108b9372fbaa673f"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-07T00:00:57Z",
-      "nextUpdate": "2027-01-06T00:00:57Z",
+      "issueDate": "2026-12-08T00:07:18Z",
+      "nextUpdate": "2027-01-07T00:07:18Z",
       "fmspc": "10A06D000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -32826,14 +32826,14 @@
         }
       ]
     },
-    "signature": "ee662811d38fafa68bd87a7690553c44031fdfef8280b8a715b7881ca4c40490718b40aab3e5fe5eb4f4b3a6dc565baac000975fb1bf4959dac928d12ce6b3a1"
+    "signature": "8ed7ab3a3eee5469318e4904aafe521cda0426d295d0463469a511867473b44724d4bb0fe532f02d755de8d41b99058d50853004766dd8ebe25b7aebc7f87bf9"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-07T00:00:57Z",
-      "nextUpdate": "2027-01-06T00:00:57Z",
+      "issueDate": "2026-12-08T00:07:18Z",
+      "nextUpdate": "2027-01-07T00:07:18Z",
       "fmspc": "10A06D000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -33520,14 +33520,14 @@
         }
       ]
     },
-    "signature": "09679538c59240f50b9ce974f50508e582999ef04f5f60715e34d15ddd4663d20fc0230a9ebfc79ce70521aab0ace279bedef1868834b94fbc4e7230009a8f51"
+    "signature": "4fa6f47e4674436c1922647c20e300a9b4d95728839f3d26cc8f469c976f6e0b98912adbe197137efc954128c833196ea0d81a55636e98f989b8e57ab41dcdd8"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:15:44Z",
-      "nextUpdate": "2027-01-05T23:15:44Z",
+      "issueDate": "2026-12-08T00:07:18Z",
+      "nextUpdate": "2027-01-07T00:07:18Z",
       "fmspc": "00806F050000",
       "pceId": "0000",
       "tcbType": 0,
@@ -34082,14 +34082,14 @@
         }
       ]
     },
-    "signature": "99ee85dac7d125a33845aed887037b2bf875b7591b72f12bbf6d5b141758e4962c1d64f0eadff867290586f70b489f486037cf4bf141cf70c4b189bbccf56d2e"
+    "signature": "4532f1a40821fbec9e5202f495a31e6829d383fb8ca41b6508831f27e1731dc67305b3fda9ae28c265a84970d1d042f1142b84c13a886eac5189bf4cdeccc610"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-07T00:05:48Z",
-      "nextUpdate": "2027-01-06T00:05:48Z",
+      "issueDate": "2026-12-07T23:22:41Z",
+      "nextUpdate": "2027-01-06T23:22:41Z",
       "fmspc": "00806F050000",
       "pceId": "0000",
       "tcbType": 0,
@@ -35219,14 +35219,14 @@
         }
       ]
     },
-    "signature": "c7acc2d4787c406f53be820b7e65140a9a4f93307fd37888d7dd7692118f35b5866ba0f869dce011b6489de23cb2664d49b02d3bbec6ad50daa0db5ec2e18941"
+    "signature": "1322a22417df8b7d2b471b3cf7bc13193a6840395c33514acb07b24fb34207250dde53d14a8b6f4984dfbd42580f380bbdd08d73348bfe1abc6cf2b6eddcf071"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-07T00:00:54Z",
-      "nextUpdate": "2027-01-06T00:00:54Z",
+      "issueDate": "2026-12-08T00:07:18Z",
+      "nextUpdate": "2027-01-07T00:07:18Z",
       "fmspc": "20906EC10000",
       "pceId": "0000",
       "tcbType": 0,
@@ -36721,14 +36721,14 @@
         }
       ]
     },
-    "signature": "4d8a2a8d67b315f59b547d506133903f9e17888c2fbd1a704d8598c8e771e7b998969fad6529ba01cfac7b14b69904c1ee21bc9a4c28e5d1f8fa3da77b9297cf"
+    "signature": "ddcfa9ca05b0279cc4b928ea2de5d25f5d0413063600ac90ef4033f13a341bcf09bfc797a8978ba34af81abfdab25fb33a0e9d5e50693ad40a70b50735482177"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-07T23:45:00Z",
+      "nextUpdate": "2027-01-06T23:45:00Z",
       "fmspc": "90C06F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -37115,14 +37115,14 @@
         }
       ]
     },
-    "signature": "6bf243405d79e44f942a4699fedfafa17a1aaf190e6645db55fe5f45d8930345cae1f7c5863d6d40621c4b121ae61ef6a76830ea60ef638efd98fb3e809a1a55"
+    "signature": "790fa7619d4bf19e70400c501a7e96cb1c51f1aef2c33d975eca620f23706a3264a9be76bb22d785f96687b6f14596905cd6c1472190e780bcb707450a86ca66"
   },
   {
     "tcbInfo": {
       "id": "TDX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-07T23:45:01Z",
+      "nextUpdate": "2027-01-06T23:45:01Z",
       "fmspc": "90C06F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -37954,14 +37954,14 @@
         }
       ]
     },
-    "signature": "b8d852ad48a11755cbba8161463deb277bf45e6ffd8f61805c1435472d2360147584a0c5f6f5132eed175800222b8d89f31ff63d48d38c5b3ca6ce56e6b32351"
+    "signature": "39c70904a7e8ddc122126e03d1060ed82b9207288246c36aa2d4ed1579543101e204868947a9ad9360d2a9083104d0b317b66e20ccb9d05b44028a583694f080"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-06T23:45:01Z",
-      "nextUpdate": "2027-01-05T23:45:01Z",
+      "issueDate": "2026-12-08T00:07:18Z",
+      "nextUpdate": "2027-01-07T00:07:18Z",
       "fmspc": "00806F000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -38516,14 +38516,14 @@
         }
       ]
     },
-    "signature": "17f5299872cc327600018840703f6da9b9da8ce0da73e813737bcc896438b90644bd512689c9c22732dcf2f5b0d57f303a1b295df9262005bea362f793c950e6"
+    "signature": "9445480443e2173eec83efb033e28f7866cf3e1ac11f43d3d066cfa5612fa18f3fe6620ed55eb77f359a087730a00b95afafd7d54c316d7764bb0b66acc7a332"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-07T00:00:55Z",
-      "nextUpdate": "2027-01-06T00:00:55Z",
+      "issueDate": "2026-12-08T00:07:18Z",
+      "nextUpdate": "2027-01-07T00:07:18Z",
       "fmspc": "00906EB10000",
       "pceId": "0000",
       "tcbType": 0,
@@ -40099,14 +40099,14 @@
         }
       ]
     },
-    "signature": "8a19f78276b5468b66a8cb9b49de236469c69386af1cf1dd8c0d89b26c26de68090ae6a25cf994b2820bb5320c60202ba43920e892032fdd68296fbd155320ff"
+    "signature": "d6e9290f62459b06e117eeb857f944ab581d44d5d8d93b7a027da4a375f873c52d9832fa66d8288668eef476e720173fc5df1deeb0b009bf2851d76126181155"
   },
   {
     "tcbInfo": {
       "id": "SGX",
       "version": 3,
-      "issueDate": "2026-12-07T00:01:02Z",
-      "nextUpdate": "2027-01-06T00:01:02Z",
+      "issueDate": "2026-12-07T23:45:00Z",
+      "nextUpdate": "2027-01-06T23:45:00Z",
       "fmspc": "00606A000000",
       "pceId": "0000",
       "tcbType": 0,
@@ -41388,6 +41388,6 @@
         }
       ]
     },
-    "signature": "4f14b7682034e1056ec3eb8ea222fbc8589c934be735b950f00ca721cd655a01ebc447c173773ba565d4f28b6703fbc8d3cb48b56bc3feba74ced8f9206dd004"
+    "signature": "c1bef870c81d829e8ad907e69694ba30bfaedcfe8c1fb8d9332cf51a2922a7d3ae0b1bab67cf4800a41193d834e633d4db58d93d33c261b89487799d83e99bd5"
   }
 ]
